@@ -1,26 +1,417 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Angel Tsai</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angel Tsai | Personal Website</title>
+
+<style>
+:root{
+--bg:#ffffff;
+--panel:#f6f8fa;
+--text:#1f2328;
+--muted:#59636e;
+--line:#d8dee4;
+--accent:#1f4e79;
+--accent-soft:#e8f0f8;
+--tag:#eef1f4;
+}
+*{box-sizing:border-box}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+
+a{
+color:var(--accent);
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+nav{
+position:sticky;
+top:0;
+background:var(--bg);
+border-bottom:1px solid var(--line);
+z-index:5;
+}
+
+nav .wrap{
+display:flex;
+gap:20px;
+align-items:center;
+overflow-x:auto;
+padding:12px 16px;
+max-width:1040px;
+margin:0 auto;
+}
+
+nav .brand{
+font-weight:700;
+margin-right:auto;
+}
+
+.layout{
+max-width:1040px;
+margin:0 auto;
+padding:32px 16px;
+display:grid;
+grid-template-columns:240px 1fr;
+gap:48px;
+}
+
+aside{
+position:sticky;
+top:76px;
+align-self:start;
+}
+
+.avatar{
+width:120px;
+height:120px;
+border-radius:50%;
+background:var(--accent-soft);
+color:var(--accent);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:40px;
+font-weight:700;
+margin-bottom:14px;
+}
+
+aside ul{
+list-style:none;
+padding:0;
+}
+
+main section{
+padding-bottom:28px;
+margin-bottom:28px;
+border-bottom:1px solid var(--line);
+}
+
+h1{
+font-size:34px;
+margin:0;
+}
+
+.lead{
+font-size:18px;
+color:var(--muted);
+}
+
+.targets{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+padding:0;
+list-style:none;
+}
+
+.targets li{
+background:var(--accent-soft);
+color:var(--accent);
+padding:4px 12px;
+border-radius:999px;
+font-size:14px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+gap:16px;
+}
+
+.card{
+background:var(--panel);
+border:1px solid var(--line);
+border-radius:10px;
+padding:18px;
+}
+
+.tags{
+display:flex;
+flex-wrap:wrap;
+gap:6px;
+margin-bottom:10px;
+}
+
+.tags span{
+background:var(--tag);
+padding:2px 8px;
+border-radius:4px;
+font-size:12px;
+}
+
+.item{
+margin-bottom:20px;
+}
+
+.item-head{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.when{
+color:var(--muted);
+font-size:14px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:150px 1fr;
+gap:8px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+color:var(--muted);
+}
+
+@media(max-width:760px){
+.layout{
+grid-template-columns:1fr;
+}
+aside{
+position:static;
+}
+}
+</style>
 </head>
+
 <body>
-    <h1>Angel Tsai</h1>
 
-    <p>Bachelor of Business Administration in Accounting, The University of Hong Kong.</p>
+<nav>
+<div class="wrap">
+<a class="brand" href="#top">Angel Tsai</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#leadership">Leadership</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
 
-    <h2>About Me</h2>
+<div class="layout" id="top">
 
-    <p>
-    I am interested in accounting, ESG reporting and data analytics.
-    </p>
+<aside>
 
-    <h2>Projects</h2>
+<div class="avatar">AT</div>
 
-    <ul>
-      <li>
-      ExxonMobil CSR Analysis
-      </li>
-    </ul>
+<h2>Angel Tsai</h2>
 
-</body>
-</html>
+<p>
+BBA (Accounting & Finance)<br>
+The University of Hong Kong<br>
+Expected Graduation: Jun 2027
+</p>
+
+<p>Hong Kong</p>
+
+<ul>
+<li><a href="https://www.linkedin.com/in/angel-tsai/">LinkedIn</a></li>
+<li><a href="https://github.com/angel-tcm">GitHub</a></li>
+<li><a href="mailto:angeltsai1118.at@gmail.com">Email</a></li>
+</ul>
+
+</aside>
+
+<main>
+
+<section>
+
+<h1>Hi, I'm Angel.</h1>
+
+<p class="lead">
+Final-year Accounting & Finance student at HKU with interests in sustainable finance, ESG reporting, corporate governance and financial data analytics.
+</p>
+
+<ul class="targets">
+<li>Sustainable Finance</li>
+<li>ESG & Sustainability</li>
+<li>Corporate Governance</li>
+<li>Data Analytics</li>
+</ul>
+
+</section>
+
+<section id="experience">
+
+<h3>Experience</h3>
+
+<div class="item">
+<div class="item-head">
+<h4>Bank of China (Hong Kong)</h4>
+<span class="when">Jul 2026 – Aug 2026</span>
+</div>
+
+<p>Summer Intern – Corporate Social Responsibility Team</p>
+
+<ul>
+<li>Led a team of 5 interns in proposing ESG and AI initiatives.</li>
+<li>Reviewed sponsorship applications and conducted quality checks on published materials.</li>
+<li>Liaised with stakeholders and supported sustainability programs.</li>
+</ul>
+</div>
+
+<div class="item">
+<div class="item-head">
+<h4>Securities and Futures Commission</h4>
+<span class="when">Dec 2025 – Jan 2026</span>
+</div>
+
+<p>Sustainable Finance Intern</p>
+
+<ul>
+<li>Conducted ESG regulatory research across major jurisdictions.</li>
+<li>Supported policy research on ESG rating providers and ISSB adoption.</li>
+</ul>
+</div>
+
+<div class="item">
+<div class="item-head">
+<h4>SF REIT Asset Management</h4>
+<span class="when">May 2024 – May 2025</span>
+</div>
+
+<p>Student Intern</p>
+
+<ul>
+<li>Supported compliance review of annual and interim reports.</li>
+<li>Ensured compliance with Hong Kong Listing Rules and disclosure requirements.</li>
+<li>Grew LinkedIn followers from 300 to 1,750 (+483%) in two months.</li>
+</ul>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h3>Projects</h3>
+
+<div class="cards">
+
+<article class="card">
+
+<h4>Board Tenure, Earnings Quality and Future Stock Returns</h4>
+
+<div class="tags">
+<span>R</span>
+<span>Corporate Governance</span>
+<span>Panel Data</span>
+<span>Regression</span>
+<span>WRDS</span>
+</div>
+
+<p>
+Do long-serving directors improve corporate governance through experience, or do lengthy tenures reduce board independence and financial reporting quality?
+</p>
+
+<p>
+The study investigates whether board tenure influences earnings quality and future stock returns.
+</p>
+
+<p>
+<strong>Methods:</strong> Modified Jones Model, discretionary accruals analysis, stock-return analysis, multivariate regression models.
+</p>
+
+<p>
+<strong>Data:</strong> Director information, financial statement data and stock return data.
+</p>
+
+<p>
+<strong>Important:</strong> Licensed datasets are not distributed on this website. Only methodology, code, visualisations and findings are presented.
+</p>
+
+<p>
+<strong>Status:</strong> Ongoing research project.
+</p>
+
+<p>
+<a href="YOUR_PROJECT_LINK">Live Report</a> |
+<a href="YOUR_PROJECT_GITHUB">GitHub Repository</a>
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+<section id="leadership">
+
+<h3>Leadership & Activities</h3>
+
+<div class="item">
+<h4>Cathay Hackathon 2025</h4>
+<p>Finalist</p>
+</div>
+
+<div class="item">
+<h4>Hong Kong Securities and Investment Institute Case Competition 2024</h4>
+<p>Best Performer, Team Leader</p>
+</div>
+
+<div class="item">
+<h4>G17 University Ambassadors Consortium</h4>
+<p>University Ambassador</p>
+</div>
+
+</section>
+
+<section id="skills">
+
+<h3>Skills</h3>
+
+<dl class="skills">
+
+<dt>Technical</dt>
+<dd>R, SQL, Power BI, Excel, GitHub</dd>
+
+<dt>Business</dt>
+<dd>Corporate Governance, ESG Analysis, Sustainable Finance, Financial Reporting</dd>
+
+<dt>Tools</dt>
+<dd>Power BI, Excel, PowerPoint, Canva</dd>
+
+<dt>Languages</dt>
+<dd>Cantonese, Mandarin, English (IELTS 7.0)</dd>
+
+</dl>
+
+</section>
+
+<section id="contact">
+
+<h3>Contact</h3>
+
+<p>
+Email:
+<a href="mailto:angeltsai1118.at@gmail.com">
+angeltsai1118.at@gmail.com
+</a>
+</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/angel-tsai/">
+https://www.linkedin.com/in/angel-tsai/
+</a>
+</p>
+
+</section>
+
+</main>
+</div>
+
+<footer>
+Built with GitHub
