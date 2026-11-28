@@ -1,32 +1,74 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Angel Tsai | Personal Website</title>
 
 <style>
-:root{
---bg:#ffffff;
---panel:#f6f8fa;
---text:#1f2328;
---muted:#59636e;
---line:#d8dee4;
---accent:#1f4e79;
---accent-soft:#e8f0f8;
---tag:#eef1f4;
-}
-*{box-sizing:border-box}
-
 body{
+font-family:Arial,sans-serif;
 margin:0;
-background:var(--bg);
-color:var(--text);
-font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+padding:0;
+background:#f8f9fa;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#1f4e79;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+font-size:2.5em;
+}
+
+header p{
+margin-top:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+section{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.08);
+}
+
+h2{
+color:#1f4e79;
+border-bottom:2px solid #e5e5e5;
+padding-bottom:10px;
+}
+
+.tag{
+display:inline-block;
+background:#eaf1f8;
+color:#1f4e79;
+padding:5px 10px;
+margin:3px;
+border-radius:15px;
+font-size:14px;
+}
+
+.project{
+border-left:4px solid #1f4e79;
+padding-left:15px;
+margin-top:15px;
 }
 
 a{
-color:var(--accent);
+color:#1f4e79;
 text-decoration:none;
 }
 
@@ -34,365 +76,263 @@ a:hover{
 text-decoration:underline;
 }
 
-nav{
-position:sticky;
-top:0;
-background:var(--bg);
-border-bottom:1px solid var(--line);
-z-index:5;
-}
-
-nav .wrap{
-display:flex;
-gap:20px;
-align-items:center;
-overflow-x:auto;
-padding:12px 16px;
-max-width:1040px;
-margin:0 auto;
-}
-
-nav .brand{
-font-weight:700;
-margin-right:auto;
-}
-
-.layout{
-max-width:1040px;
-margin:0 auto;
-padding:32px 16px;
-display:grid;
-grid-template-columns:240px 1fr;
-gap:48px;
-}
-
-aside{
-position:sticky;
-top:76px;
-align-self:start;
-}
-
-.avatar{
-width:120px;
-height:120px;
-border-radius:50%;
-background:var(--accent-soft);
-color:var(--accent);
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:40px;
-font-weight:700;
-margin-bottom:14px;
-}
-
-aside ul{
-list-style:none;
-padding:0;
-}
-
-main section{
-padding-bottom:28px;
-margin-bottom:28px;
-border-bottom:1px solid var(--line);
-}
-
-h1{
-font-size:34px;
-margin:0;
-}
-
-.lead{
-font-size:18px;
-color:var(--muted);
-}
-
-.targets{
-display:flex;
-flex-wrap:wrap;
-gap:8px;
-padding:0;
-list-style:none;
-}
-
-.targets li{
-background:var(--accent-soft);
-color:var(--accent);
-padding:4px 12px;
-border-radius:999px;
-font-size:14px;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
-gap:16px;
-}
-
-.card{
-background:var(--panel);
-border:1px solid var(--line);
-border-radius:10px;
-padding:18px;
-}
-
-.tags{
-display:flex;
-flex-wrap:wrap;
-gap:6px;
-margin-bottom:10px;
-}
-
-.tags span{
-background:var(--tag);
-padding:2px 8px;
-border-radius:4px;
-font-size:12px;
-}
-
-.item{
-margin-bottom:20px;
-}
-
-.item-head{
-display:flex;
-justify-content:space-between;
-flex-wrap:wrap;
-}
-
-.when{
-color:var(--muted);
-font-size:14px;
-}
-
-.skills{
-display:grid;
-grid-template-columns:150px 1fr;
-gap:8px;
-}
-
 footer{
 text-align:center;
 padding:20px;
-color:var(--muted);
-}
-
-@media(max-width:760px){
-.layout{
-grid-template-columns:1fr;
-}
-aside{
-position:static;
-}
+color:#666;
 }
 </style>
-</head>
 
+</head>
 <body>
 
-<nav>
-<div class="wrap">
-<a class="brand" href="#top">Angel Tsai</a>
-<a href="#experience">Experience</a>
-<a href="#projects">Projects</a>
-<a href="#leadership">Leadership</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
-</div>
-</nav>
+<header>
 
-<div class="layout" id="top">
-
-<aside>
-
-<div class="avatar">AT</div>
-
-<h2>Angel Tsai</h2>
+<h1>Angel Tsai</h1>
 
 <p>
 BBA (Accounting & Finance)<br>
 The University of Hong Kong<br>
-Expected Graduation: Jun 2027
+Expected Graduation: June 2027
 </p>
 
-<p>Hong Kong</p>
+<p>
+<a href="https://www.linkedin.com/in/angel-tsai-663703294/" style="color:white;">
+LinkedIn
+</a>
+|
+<a href="mailto:angeltsai1118.at@gmail.com" style="color:white;">
+Email
+</a>
+|
+<a href="https://github.com/angel-tcm" style="color:white;">
+GitHub
+</a>
+</p>
 
-<ul>
-<li><a href="https://www.linkedin.com/in/angel-tsai/">LinkedIn</a></li>
-<li><a href="https://github.com/angel-tcm">GitHub</a></li>
-<li><a href="mailto:angeltsai1118.at@gmail.com">Email</a></li>
-</ul>
+</header>
 
-</aside>
-
-<main>
+<div class="container">
 
 <section>
 
-<h1>Hi, I'm Angel.</h1>
+<h2>About Me</h2>
 
-<p class="lead">
-Final-year Accounting & Finance student at HKU with interests in sustainable finance, ESG reporting, corporate governance and financial data analytics.
+<p>
+Hi, I'm Angel.
 </p>
 
-<ul class="targets">
-<li>Sustainable Finance</li>
-<li>ESG & Sustainability</li>
-<li>Corporate Governance</li>
-<li>Data Analytics</li>
-</ul>
+<p>
+I am a final-year Accounting and Finance student at The University of Hong Kong with interests in sustainable finance, ESG reporting, corporate governance, and financial data analytics. Through internships in corporate social responsibility, sustainable finance, investor relations and financial reporting, I have developed experience in combining business insights with data-driven decision-making.
+</p>
+
+<p>
+Recipient of the HKU Business School Thomas Kwok & Family Future Leader Scholarship (2026–2027).
+</p>
+
+<p>
+Exchange Student at Copenhagen Business School (Jan 2026 – Jun 2026).
+</p>
+
+<div>
+<span class="tag">Sustainable Finance</span>
+<span class="tag">ESG & Sustainability</span>
+<span class="tag">Corporate Governance</span>
+<span class="tag">Data Analytics</span>
+</div>
 
 </section>
 
-<section id="experience">
+<section>
 
-<h3>Experience</h3>
+<h2>Education</h2>
 
-<div class="item">
-<div class="item-head">
-<h4>Bank of China (Hong Kong)</h4>
-<span class="when">Jul 2026 – Aug 2026</span>
-</div>
+<h3>The University of Hong Kong</h3>
 
-<p>Summer Intern – Corporate Social Responsibility Team</p>
+<p>
+Bachelor of Business Administration (Accounting and Finance)<br>
+Expected Graduation: June 2027<br>
+CGPA: 3.33
+</p>
 
 <ul>
-<li>Led a team of 5 interns in proposing ESG and AI initiatives.</li>
-<li>Reviewed sponsorship applications and conducted quality checks on published materials.</li>
-<li>Liaised with stakeholders and supported sustainability programs.</li>
+<li>Major: Accounting</li>
+<li>Minor: Finance</li>
+<li>Minor: Sustainability in Business</li>
+<li>Thomas Kwok & Family Future Leader Scholarship (2026–2027)</li>
 </ul>
-</div>
 
-<div class="item">
-<div class="item-head">
-<h4>Securities and Futures Commission</h4>
-<span class="when">Dec 2025 – Jan 2026</span>
-</div>
+<h3>Copenhagen Business School</h3>
 
-<p>Sustainable Finance Intern</p>
+<p>
+Exchange Programme (Jan 2026 – Jun 2026)
+</p>
+
+</section>
+
+<section>
+
+<h2>Professional Experience</h2>
+
+<h3>Bank of China (Hong Kong)</h3>
+
+<p>
+Summer Intern – Corporate Social Responsibility Team<br>
+Jul 2026 – Aug 2026
+</p>
 
 <ul>
-<li>Conducted ESG regulatory research across major jurisdictions.</li>
-<li>Supported policy research on ESG rating providers and ISSB adoption.</li>
+<li>Led a team of 5 interns in developing and proposing ESG and AI initiatives.</li>
+<li>Reviewed sponsorship applications and conducted thorough quality checks on published materials.</li>
+<li>Liaised with external stakeholders and supported sustainability programmes.</li>
 </ul>
-</div>
 
-<div class="item">
-<div class="item-head">
-<h4>SF REIT Asset Management</h4>
-<span class="when">May 2024 – May 2025</span>
-</div>
+<h3>Securities and Futures Commission</h3>
 
-<p>Student Intern</p>
+<p>
+Sustainable Finance Intern<br>
+Dec 2025 – Jan 2026
+</p>
 
 <ul>
-<li>Supported compliance review of annual and interim reports.</li>
+<li>Conducted research on ESG regulations and sustainability reporting requirements.</li>
+<li>Supported policy development related to ESG rating providers and ISSB adoption in Hong Kong.</li>
+</ul>
+
+<h3>SF REIT Asset Management Limited</h3>
+
+<p>
+Student Intern<br>
+May 2024 – May 2025
+</p>
+
+<ul>
+<li>Supported compliance reviews of annual and interim reports.</li>
 <li>Ensured compliance with Hong Kong Listing Rules and disclosure requirements.</li>
-<li>Grew LinkedIn followers from 300 to 1,750 (+483%) in two months.</li>
+<li>Increased LinkedIn followers from 300 to 1,750 (+483%) within two months.</li>
 </ul>
+
+<h3>F.L. Chim & Co.</h3>
+
+<p>
+Summer Intern<br>
+May 2023 – Jul 2023
+</p>
+
+</section>
+
+<section>
+
+<h2>Research Project</h2>
+
+<div class="project">
+
+<h3>Board Tenure, Earnings Quality and Future Stock Returns</h3>
+
+<div>
+<span class="tag">Corporate Governance</span>
+<span class="tag">R</span>
+<span class="tag">Regression Analysis</span>
+<span class="tag">Panel Data</span>
+<span class="tag">Sustainable Finance</span>
+</div>
+
+<p>
+<b>Research Question</b>
+</p>
+
+<p>
+Do long-serving directors improve corporate governance through accumulated experience, or do lengthy tenures reduce board independence and financial reporting quality?
+</p>
+
+<p>
+<b>Hypothesis 1</b>
+</p>
+
+<p>
+Firms with longer average board tenure exhibit lower earnings quality because long-tenured directors may become less independent and provide weaker monitoring.
+</p>
+
+<p>
+<b>Hypothesis 2</b>
+</p>
+
+<p>
+Firms with longer average board tenure experience lower future stock returns because limited board refreshment may reduce innovation and oversight effectiveness.
+</p>
+
+<p>
+<b>Methodology</b>
+</p>
+
+<ul>
+<li>Construct board-tenure measures including average tenure, median tenure and proportion of long-tenured directors.</li>
+<li>Estimate discretionary accruals using the Modified Jones Model.</li>
+<li>Measure future firm performance using subsequent stock returns.</li>
+<li>Conduct multivariate regression analysis controlling for firm characteristics, industry effects and year effects.</li>
+</ul>
+
+<p>
+<b>Research Contribution</b>
+</p>
+
+<p>
+This project contributes to the debate on whether long-serving directors strengthen corporate governance through experience or weaken governance through reduced independence.
+</p>
+
+<p>
+<b>Important Note</b>
+</p>
+
+<p>
+Licensed datasets from ISS Directors, Compustat, CRSP and WRDS are not distributed through this website. Only research methodology, code, visualisations and findings are presented.
+</p>
+
 </div>
 
 </section>
 
-<section id="projects">
+<section>
 
-<h3>Projects</h3>
+<h2>Leadership & Activities</h2>
 
-<div class="cards">
-
-<article class="card">
-
-<h4>Board Tenure, Earnings Quality and Future Stock Returns</h4>
-
-<div class="tags">
-<span>R</span>
-<span>Corporate Governance</span>
-<span>Panel Data</span>
-<span>Regression</span>
-<span>WRDS</span>
-</div>
-
-<p>
-Do long-serving directors improve corporate governance through experience, or do lengthy tenures reduce board independence and financial reporting quality?
-</p>
-
-<p>
-The study investigates whether board tenure influences earnings quality and future stock returns.
-</p>
-
-<p>
-<strong>Methods:</strong> Modified Jones Model, discretionary accruals analysis, stock-return analysis, multivariate regression models.
-</p>
-
-<p>
-<strong>Data:</strong> Director information, financial statement data and stock return data.
-</p>
-
-<p>
-<strong>Important:</strong> Licensed datasets are not distributed on this website. Only methodology, code, visualisations and findings are presented.
-</p>
-
-<p>
-<strong>Status:</strong> Ongoing research project.
-</p>
-
-<p>
-<a href="YOUR_PROJECT_LINK">Live Report</a> |
-<a href="YOUR_PROJECT_GITHUB">GitHub Repository</a>
-</p>
-
-</article>
-
-</div>
+<ul>
+<li><b>Cathay Hackathon 2025</b> – Finalist</li>
+<li><b>Hong Kong Securities and Investment Institute Case Competition 2024</b> – Best Performer, Team Leader</li>
+<li><b>G17 University Ambassadors Consortium (2025–2026)</b> – University Ambassador</li>
+</ul>
 
 </section>
 
-<section id="leadership">
+<section>
 
-<h3>Leadership & Activities</h3>
+<h2>Certifications</h2>
 
-<div class="item">
-<h4>Cathay Hackathon 2025</h4>
-<p>Finalist</p>
-</div>
-
-<div class="item">
-<h4>Hong Kong Securities and Investment Institute Case Competition 2024</h4>
-<p>Best Performer, Team Leader</p>
-</div>
-
-<div class="item">
-<h4>G17 University Ambassadors Consortium</h4>
-<p>University Ambassador</p>
-</div>
+<ul>
+<li>CFA Institute Sustainable Investing Certificate Candidate</li>
+<li>Principles of Sustainable Finance (Erasmus University Rotterdam)</li>
+<li>Economics and Policies of Climate Change (EDHEC Business School)</li>
+<li>The Finance of Climate Change (EDHEC Business School)</li>
+</ul>
 
 </section>
 
-<section id="skills">
+<section>
 
-<h3>Skills</h3>
+<h2>Skills</h2>
 
-<dl class="skills">
-
-<dt>Technical</dt>
-<dd>R, SQL, Power BI, Excel, GitHub</dd>
-
-<dt>Business</dt>
-<dd>Corporate Governance, ESG Analysis, Sustainable Finance, Financial Reporting</dd>
-
-<dt>Tools</dt>
-<dd>Power BI, Excel, PowerPoint, Canva</dd>
-
-<dt>Languages</dt>
-<dd>Cantonese, Mandarin, English (IELTS 7.0)</dd>
-
-</dl>
+<ul>
+<li><b>Technical:</b> R, Power BI, Excel</li>
+<li><b>Business:</b> ESG Analysis, Sustainable Finance, Corporate Governance, Financial Reporting</li>
+<li><b>Tools:</b> Power BI, Excel, PowerPoint, Canva</li>
+<li><b>Languages:</b> Cantonese (Native), Mandarin (Fluent), English (Fluent, IELTS 7.0)</li>
+</ul>
 
 </section>
 
-<section id="contact">
+<section>
 
-<h3>Contact</h3>
+<h2>Contact</h2>
 
 <p>
 Email:
@@ -403,15 +343,25 @@ angeltsai1118.at@gmail.com
 
 <p>
 LinkedIn:
-<a href="https://www.linkedin.com/in/angel-tsai/">
-https://www.linkedin.com/in/angel-tsai/
+<a href="https://www.linkedin.com/in/angel-tsai-663703294/" target="_blank">
+linkedin.com/in/angel-tsai-663703294
+</a>
+</p>
+
+<p>
+GitHub:
+<a href="https://github.com/angel-tcm" target="_blank">
+github.com/angel-tcm
 </a>
 </p>
 
 </section>
 
-</main>
 </div>
 
 <footer>
-Built with GitHub
+© 2026 Angel Tsai | Built with GitHub Pages
+</footer>
+
+</body>
+</html>
